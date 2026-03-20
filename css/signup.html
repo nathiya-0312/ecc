@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login & Signup</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: lightcoral;
+}
+
+.container {
+    width: 400px;
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    position: relative;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+input[type="radio"] {
+    display: none;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+}
+
+.buttons label {
+    cursor: pointer;
+    padding: 10px 20px;
+    background: #ddd;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+#login:checked ~ .buttons label[for="login"],
+#signup:checked ~ .buttons label[for="signup"] {
+    background: olive;
+    color: white;
+}
+
+.form-box form {
+    display: none;
+    flex-direction: column;
+}
+
+#login:checked ~ .form-box .login-form {
+    display: flex;
+}
+
+#signup:checked ~ .form-box .signup-form {
+    display: flex;
+}
+
+form h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+form input,
+form select {
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+}
+
+form input:focus,
+form select:focus {
+    border-color: #4e73df;
+}
+
+.gender {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.gender input {
+    margin-right: 5px;
+}
+
+button {
+    padding: 10px;
+    background: #4e73df;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: olive;
+}
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Toggle Buttons -->
+    <input type="radio" name="tab" id="login" checked>
+    <input type="radio" name="tab" id="signup">
+
+    <div class="buttons">
+        <label for="login">Login</label>
+        <label for="signup">Signup</label>
+    </div>
+
+    <div class="form-box">
+
+        <!-- Login Form -->
+        <form class="login-form">
+            <h2>Login</h2>
+
+            <input type="email" placeholder="Email" required>
+            <input type="password" placeholder="Password" required>
+
+            <button type="submit">Login</button>
+        </form>
+
+        <!-- Signup Form -->
+        <form class="signup-form">
+            <h2>Create Account</h2>
+
+            <input type="text" placeholder="Full Name" required>
+            <input type="text" placeholder="Father Name" required>
+            <input type="email" placeholder="Email" required>
+            <input type="tel" placeholder="Contact Number" required>
+
+            <!-- Gender -->
+            <div class="gender">
+                <label><input type="radio" name="gender"> Male</label>
+                <label><input type="radio" name="gender"> Female</label>
+                <label><input type="radio" name="gender"> Other</label>
+            </div>
+
+            <!-- Education -->
+            <select required>
+                <option value="">Educational Qualification</option>
+                <option>B.E / B.Tech</option>
+                <option>B.Sc</option>
+                <option>B.Com</option>
+                <option>M.E / M.Tech</option>
+                <option>Other</option>
+            </select>
+
+            <!-- Skills -->
+            <input type="text" placeholder="Skill Set (HTML, CSS, Java...)" required>
+
+            <input type="password" placeholder="Password" required>
+
+            <button type="submit">Sign Up</button>
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>

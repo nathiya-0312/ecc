@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            background-color: ghostwhite;
+            
+        }
+        .details{
+            display: flex;
+            background-color: grey;
+            font-size: 30px;
+            margin: 10px;
+            gap: 40px;
+            align-content: center;
+            
+        }
+        .t{
+            background-color: lightgrey;
+            padding: 40px;
+            margin: 10px;
+            gap: 40%;
+            display: grid;
+            grid-template-columns: repeat(2,1fr);
+            font-size: 30px;
+
+        }
+        .from1{
+            justify-content: 10%right;
+            top: 40px;
+            
+        }
+        /* .item{
+            background-color: lightslategray;
+            font-size: 30px;
+            padding: 40px;
+            text-align: center;
+        } */
+         .item{
+            background-color: gray;
+            padding: 10px;
+            margin: 10px;
+         }
+           table{
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 15px;
+            padding: 40px;
+            font-size: 30px;
+        }
+
+        table th, table td{
+            padding: 8px;
+            border-bottom: 1px solid #ddd;
+            text-align: left;
+        }
+        .f{
+            background-color: gray;
+            padding: 10px;
+            margin: 10px;
+            font-size: 30px;
+            
+            display: flex;
+            align-items: flex-end;
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="details">
+            invoice number :0312
+            Date           :19.02.2026
+</div>
+<div class="t">
+<div class="from">
+    <h2>From</h2>
+    <p>meesho</p>
+    <p>123,main road,1st street</p>
+    <p>location:mumbai</p></div>
+    <div class="from1">
+        <h2>To</h2>
+        <p>Nathiya</p>
+        <p>2/27 second street</p>
+        <p>karur</p>
+    </div></div>
+    <div class="item">
+     <table>
+        <tr>
+            <th>Item</th>
+            <th>Qty</th>
+            <th>Price</th>
+        </tr>
+        <tr>
+            <td>Watch</td>
+            <td>1</td>
+            <td>1200</td>
+        </tr>
+       
+    </table>
+        <div class="f">
+            <!-- <p>Total price=1200</p> -->
+            <p>Due Date: 28.03.2026</p>
+        </div>
+    </div>
+</div>
+
+    </div>
+</body>
+</html>

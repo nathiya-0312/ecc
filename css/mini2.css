@@ -1,0 +1,14 @@
+#main-nav li{
+
+list-style-type: none;
+margin: 0;
+}
+#main-nav > ul{
+    background-color: blanchedalmond;
+}
+.active-link{
+    color: brown;
+}
+h1,h2{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}

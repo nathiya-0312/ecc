@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <style>
+        /* page background */
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to right, #1e90ff, #00bcd4);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* calculator card */
+.calculator {
+    background: #ffffff;
+    padding: 15px;
+    width: 200px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* display area */
+.display {
+    background: #f2f2f2;
+    padding: 10px;
+    text-align: right;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+/* grid buttons */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+}
+
+/* normal button */
+button {
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background: #e0e0e0;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* operator color */
+.op {
+    background: #ffd166;
+}
+
+/* clear button */
+.clear {
+    background: #ff6b6b;
+    color: white;
+}
+
+/* equal button */
+.equal {
+    margin-top: 10px;
+    width: 100%;
+    padding: 10px;
+    background: #06d6a0;
+    color: white;
+    border-radius: 6px;
+}
+
+    </style>
+
+<div class="container">
+    <div class="calculator">
+        <div class="display">6.2+4=10.2</div>
+
+        s<div class="buttons">
+            <button class="op">+</button>
+            <button class="op">-</button>
+            <button class="op">x</button>
+            <button class="op">/</button>
+
+            <button>7</button>
+            <button>8</button>
+            <button>9</button>
+            <button>4</button>
+
+            <button>5</button>
+            <button>6</button>
+            <button>1</button>
+            <button>2</button>
+
+            <button>3</button>
+            <button>0</button>
+            <button class="dot">.</button>
+            <button class="clear">C</button>
+        </div>
+
+        <button class="equal">=</button>
+    </div>
+</div>
+
+</body>
+</html>

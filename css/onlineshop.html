@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Shoping</title>
+    <style>
+ 
+.nav{
+    display: flex;
+    justify-content: space-between;
+    background: pink;
+    padding: 15px;
+}
+
+.nav a{
+    margin-left: 30px;
+    text-decoration: none;
+    color: black;
+}
+
+.title{
+    text-align: center;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.products{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+    padding: 20px;
+    background-color: aliceblue;
+}
+
+
+.card{
+    position: relative;
+    border: 1px solid gray;
+    padding: 20px;
+    text-align: center;
+    transition: 0.3s; 
+}
+
+
+.card:hover{
+    transform: scale(1.1);
+    background: #ffe6e6;
+}
+
+
+.sale{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: red;
+    color: white;
+    padding: 5px;
+}
+
+
+button{
+    background: hotpink;
+    border: none;
+    padding: 10px;
+    color: white;
+}
+button:hover{
+    background-color: green;
+        transform: rotateY(180deg);
+}
+
+
+@media(max-width:768px){
+    .products{
+        grid-template-columns: 1fr;
+    }
+
+    .nav{
+        flex-direction: column;
+        text-align: center;
+    }
+}
+    </style>
+</head>
+
+
+<nav class="nav">
+    <h2>Lime Load</h2>
+    <div>
+        <a href="#">Home</a>
+        <a href="#">Shop</a>
+        <a href="#">Contact</a>
+    </div>
+</nav>
+
+<h1 class="title">Latest Collection</h1>
+
+
+<div class="products">
+
+    
+    <div class="card">
+        <span class="sale">SALE</span>
+        <img src="samples/tissu.jfif">
+        <h3>Tissu Wear</h3>
+        <p>$49</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+        <span class="sale">SALE</span>
+        <img src="samples/sare.png">
+        <h3>Silk Saree</h3>
+        <p>$59</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+        <span class="sale">SALE</span>
+        <img src="samples/party.jfif">
+        <h3>Party Wear</h3>
+        <p>$69</p>
+        <button>Buy Now</button>
+    </div>
+
+</div>
+
+</body>
+</html>
+</body>
+</html>

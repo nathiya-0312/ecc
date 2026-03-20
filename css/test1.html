@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .nav{
+            display: flex;
+            background-color: chocolate;
+            width: 100%;
+            gap: 20px;
+         
+            text-align: right;
+        }
+ .grid{
+            display: grid;
+            grid-template-columns: repeat(5,1fr);
+      
+            text-align: center;
+            justify-items: center;
+            padding-left: 30px;
+        }
+        .grid1{
+            background-color: #040837;
+            border-radius:80px;
+            height:150px;
+            width:150px;
+            text-align: center;
+            padding: 10%;
+      }
+        .grid1 img{
+            height: 100px;
+            width: 100px;
+            padding: 10px;
+        }
+        .grid1 p{
+            color: white;
+        }
+        
+        .grid1:hover{
+            background-color: #ffcc00;
+              }
+              .grid1:hover img {
+  transform: scale(1.5);       
+}
+        .grid2{
+            background-color:#040837;
+            border-radius:80px;
+            height:150px;
+            width:150px;
+            text-align: center;
+         
+            
+        }
+        .grid2 img{
+            height: 100px;
+            width: 100px;
+            padding: 10px;
+        }
+        .grid2 p{
+            color: white;
+        }
+            .grid2:hover{
+            background-color: #ffcc00;
+              }
+              .grid2:hover img {
+  transform: scale(1.5);       
+}
+        .grid3{
+          background-color: #040837;
+            border-radius:80px;
+            height:150px;
+            width:150px;
+            text-align: center;
+         
+            
+        }
+        .grid3 img{
+            height: 100px;
+            width: 100px;
+            padding:15px;
+        }
+        .grid3 p{
+            color: white;
+        }
+           .grid3:hover{
+            background-color: #ffcc00;
+              }
+              .grid3:hover img {
+  transform: scale(1.5);       
+}
+        .grid4{
+          background-color: #040837;
+            border-radius:80px;
+            height:150px;
+            width:150px;
+            text-align: center;
+         
+            
+        }
+        .grid4 img{
+            height: 100px;
+            width: 100px;
+            padding: 10px;
+        }
+        .grid4 p{
+            color: white;
+        }
+           .grid4:hover{
+            background-color: #ffcc00;
+              }
+              .grid4:hover img {
+  transform: scale(1.5);       
+}.grid5{
+          background-color: #040837;
+            border-radius:80px;
+            height:150px;
+            width:150px;
+            text-align: center;
+         
+            
+        }
+        .grid5 img{
+            height: 100px;
+            width: 100px;
+            padding: 10px;
+        }
+        .grid5 p{
+            color: white;
+        }
+           .grid5:hover{
+            background-color: #ffcc00;
+              }
+              .grid5:hover img {
+  transform: scale(1.5);       
+}
+/* Tablet View */
+@media (max-width: 992px) {
+    .grid {
+        grid-template-columns: repeat(3, 1fr);
+        padding-left: 0;
+    }
+}
+
+/* Mobile View */
+@media (max-width: 600px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .grid1, .grid2, .grid3, .grid4, .grid5 {
+        width: 120px;
+        height: 120px;
+        border-radius: 60px;
+    }
+
+    .grid1 img,
+    .grid2 img,
+    .grid3 img,
+    .grid4 img,
+    .grid5 img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .nav {
+        flex-direction: column;
+        align-items: center;
+        padding: 10px;
+    }
+}
+    </style>
+</head>
+<body>
+    <nav class="nav">
+        <a href="#">home</a>
+         <a href="#">about</a> 
+         <a href="#">contact</a>
+    </nav>
+    <div class="grid">
+                <div class="grid1">
+                    <img src="samples/nagarcal.png">
+                    <p>Calender Date</p></div>
+                    <div class="grid2">
+                        <img src="samples/nagarcoil2.png">
+                        <p>Qualitity Granted</p>
+                    </div>
+                    <div class="grid3">
+                        <img src="samples/nagarcoil3.png">
+                        <p>Low Cost</p>
+                    </div>
+                    <div class="grid4">
+                        <img src="samples/nagarcoil4.png">
+                        <p>Top Rated</p>
+                    </div>
+                    <div class="grid5">
+                        <img src="samples/nagarcoil5.png">
+                        <p>Budget Friendly</p>
+                    </div>
+                </div>
+            </div>
+</body>
+</html>
+

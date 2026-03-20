@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Animated Invoice</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #4CAF50, #2E7D32);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        /* Invoice Card */
+        .invoice{
+            background: #fff;
+            width: 400px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            animation: fadeIn 1s ease-in-out;
+        }
+
+        /* Animation */
+        @keyframes fadeIn{
+            from{
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to{
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .invoice h2{
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .details{
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 15px;
+        }
+
+        table th, table td{
+            padding: 8px;
+            border-bottom: 1px solid #ddd;
+            text-align: left;
+        }
+
+        .total{
+            text-align: right;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        /* Animated Button */
+        .pay-btn{
+            display: block;
+            width: 100%;
+            padding: 10px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .pay-btn:hover{
+            background-color: #2E7D32;
+            transform: scale(1.05);
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="invoice">
+    <h2>Invoice</h2>
+
+    <div class="details">
+        Invoice No: 1025 <br>
+        Date: 19-02-2026 <br>
+        Customer: Nathiya
+    </div>
+
+    <table>
+        <tr>
+            <th>Item</th>
+            <th>Qty</th>
+            <th>Price</th>
+        </tr>
+        <tr>
+            <td>Laptop</td>
+            <td>1</td>
+            <td>₹50,000</td>
+        </tr>
+        <tr>
+            <td>Mouse</td>
+            <td>1</td>
+            <td>₹500</td>
+        </tr>
+    </table>
+
+    <div class="total">
+        Total: ₹50,500
+    </div>
+
+    <button class="pay-btn">Pay Now</button>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nagercoil Builders</title>
+    <link rel="icon" type="image/jpg" href="favicon.jpg">
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            
+           
+            /* font-family: monospace; */
+        }
+ 
+
+        .navbar{
+            background-color: navy;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            position: fixed;     
+    top: 0;              
+    left: 0;             
+    width: 100%;         
+    z-index: 1000;
+     
+        }
+ 
+ 
+        .logo img{
+ 
+            width: 120px;
+            height: auto;
+        }
+ 
+        .navlinks{
+           display: flex;
+           gap: 25px;
+           list-style: none;
+        }
+ 
+        .navlinks a{
+            color: white;
+            text-decoration: none;
+            font-size: 22px;
+        }
+        .navlinks a:hover{
+            color: yellow;
+        }
+ 
+        .contact{
+            background-color: yellow;
+            padding: 15px;
+            border-radius: 10px;
+            color: black !important;
+        }
+ 
+        .banner{
+            height: 100vh;
+            background: url(samples/Nagercoilbanner.png);
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        
+        }
+       
+        .bannercontent{
+               position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+   
+        }
+ 
+        .bannercontent button{
+            background-color: yellow;
+            padding: 10px;
+            border-radius:5px;
+            /* margin-right: 80px; */
+            text-align: center;
+       
+        }
+        .bannercontent span{
+color:yellow;
+transform: translate(-40%, -60%);
+        }
+        
+        .flex{
+            background: url(samples/nagarcoilflex.png);
+             }
+        .head{
+place-items: center;   
+  height: 100px;         
+  text-align: center;
+   white-space: nowrap;
+ 
+  
+        }
+        .head span{
+            color: yellow;
+        }
+        .grid{
+            display: grid;
+            grid-template-columns: repeat(5,1fr);
+      
+            text-align: center;
+            justify-items: center;
+            padding-left: 30px;
+        }
+        .grid1{
+            background-color: #040837;
+            border-radius:80px;
+            height:150px;
+            width:150px;
+            text-align: center;
+      }
+        .grid1 img{
+            height: 100px;
+            width: 100px;
+            padding: 10px;
+        }
+        .grid1 p{
+            color: white;
+        }
+        
+        .grid1:hover{
+            background-color: #ffcc00;
+              }
+              .grid1:hover img {
+  transform: scale(1.5);       
+}
+        .grid2{
+            background-color:#040837;
+            border-radius:80px;
+            height:150px;
+            width:150px;
+            text-align: center;
+         
+            
+        }
+        .grid2 img{
+            height: 100px;
+            width: 100px;
+            padding: 10px;
+        }
+        .grid2 p{
+            color: white;
+        }
+            .grid2:hover{
+            background-color: #ffcc00;
+              }
+              .grid2:hover img {
+  transform: scale(1.5);       
+}
+        .grid3{
+          background-color: #040837;
+            border-radius:80px;
+            height:150px;
+            width:150px;
+            text-align: center;
+         
+            
+        }
+        .grid3 img{
+            height: 100px;
+            width: 100px;
+            padding:15px;
+        }
+        .grid3 p{
+            color: white;
+        }
+           .grid3:hover{
+            background-color: #ffcc00;
+              }
+              .grid3:hover img {
+  transform: scale(1.5);       
+}
+        .grid4{
+          background-color: #040837;
+            border-radius:80px;
+            height:150px;
+            width:150px;
+            text-align: center;
+         
+            
+        }
+        .grid4 img{
+            height: 100px;
+            width: 100px;
+            padding: 10px;
+        }
+        .grid4 p{
+            color: white;
+        }
+           .grid4:hover{
+            background-color: #ffcc00;
+              }
+              .grid4:hover img {
+  transform: scale(1.5);       
+}.grid5{
+          background-color: #040837;
+            border-radius:80px;
+            height:150px;
+            width:150px;
+            text-align: center;
+         
+            
+        }
+        .grid5 img{
+            height: 100px;
+            width: 100px;
+            padding: 10px;
+        }
+        .grid5 p{
+            color: white;
+        }
+           .grid5:hover{
+            background-color: #ffcc00;
+              }
+              .grid5:hover img {
+  transform: scale(1.5);       
+}
+ .para{
+    padding-top: 10px;
+    text-align: center;
+    background-color: lightgrey;
+ }
+ .para span{
+    color: yellow;
+ } 
+ .para h1{
+    padding-top: 20px;
+ }  
+  .para p{
+    padding-top: 20px;
+    gap: 2px;
+ }      
+   .why-choose {
+  background: lightgoldenrodyellow;
+  padding: 80px 100px;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+/* LEFT SIDE GRID */
+.features {
+  width: 60%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px 50px;
+}
+
+.feature {
+  display: flex;
+  gap: 15px;
+}
+
+.feature img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #fff;
+  padding: 10px;
+}
+
+.feature h3 {
+  font-size: 22px;
+  margin-bottom: 8px;
+  color: #1a1a1a;
+}
+
+.feature p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #333;
+}
+
+/* RIGHT SIDE IMAGE */
+.house-image {
+  width: 40%;
+}
+
+.house-image img {
+  width: 100%;
+  border-radius: 20px;
+}
+      .service{
+        text-align: center;
+        background-color: lightgray;
+         
+         
+      } 
+      .service h2{
+        padding: 30px;
+      }
+      .service span{
+        color: yellow;
+        } 
+        .service p{
+            margin-top: 10px;
+            line-height: 1.2;
+        }
+        .gal{
+            display: grid;
+            grid-template-columns: repeat(2,1fr);
+            position: relative;
+        }
+      .gal1 img{
+        width:100%;
+    border-radius:50px;
+    padding: 20px;
+    margin-left: 20px;
+     transition: transform 0.4s ease;
+      }
+      .gal1 button{
+         position:absolute;
+    bottom:40px;
+    left:60px;
+    background:#08124d;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:6px;
+    font-weight:bold;
+    cursor:pointer;
+      }
+      .gal1 img:hover{
+transform: scale(1.05);
+      }
+         .gal2 img{
+         width:100%;
+      transition: transform 0.4s ease;
+    border-radius:50px;
+    padding: 20px;
+    
+      }
+         .gal2 button{
+         position:absolute;
+    bottom:60px;
+    right:400px;
+    background:#08124d;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:6px;
+    font-weight:bold;
+    cursor:pointer;
+      }
+       .gal2 img:hover{
+transform: scale(1.01);
+      }
+      .gall{
+        display: flex;
+        position: relative;
+      }
+       .gall1 img{
+         width:800px;
+         height: 600px;
+      transition: transform 0.4s ease;
+    border-radius:50px;
+    padding: 20px;
+ }
+    .gall1 button{
+             position:absolute;
+    bottom:40px;
+    left:60px;
+    background:#08124d;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:6px;
+    font-weight:bold;
+    
+    cursor:pointer;
+      }
+             .gall1 img:hover{
+transform: scale(1.01);
+      }
+            .gall2 img{
+         width:300px;
+         height: 600px;
+      transition: transform 0.4s ease;
+    border-radius:50px;
+    padding: 20px;
+ }
+    .gall2 button{
+             position:absolute;
+    bottom:40px;
+    right:150px;
+    background:#08124d;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:6px;
+    font-weight:bold;
+     cursor:pointer;
+      }
+             .gall2 img:hover{
+transform: scale(1.01);
+      }
+        
+ .galle{
+    display: flex;
+    position: relative;
+ }
+ .gall3 img{
+         width:600px;
+         height: 400px;
+      transition: transform 0.4s ease;
+    border-radius:50px;
+    padding: 20px;
+ }
+    .gall3 button{
+             position:absolute;
+    bottom:40px;
+    left:60px;
+    background:#08124d;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:6px;
+    font-weight:bold;
+     cursor:pointer;
+      }
+             .gall3 img:hover{
+transform: scale(1.01);
+      }
+      .gall4 img{
+         width:500px;
+         height: 400px;
+      transition: transform 0.4s ease;
+    border-radius:50px;
+    padding: 20px;
+ }
+    .gall4 button{
+             position:absolute;
+    bottom:40px;
+    right:350px;
+    background:#08124d;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:6px;
+    font-weight:bold;
+     cursor:pointer;
+      }
+             .gall4 img:hover{
+transform: scale(1.01);}
+.view{
+    text-align: center;
+    margin-top: 20px;
+}
+.view button{
+    background-color: #FFCC00;
+    color: black;
+    padding: 8px 16px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+}
+.container{
+    background-color: yellow;
+    margin-top: 20px;
+    padding: 50px;
+    position: relative;
+}
+.card1{
+position: relative;
+
+}
+
+.testimonial-section{
+    background:#e6e6a8;
+    padding:60px 80px;
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    margin-top: 10px;
+}
+
+
+.testimonial-card{
+    position:relative;
+    width:350px;
+}
+
+.testimonial-card img{
+    width:100%;
+    border-radius:20px;
+}
+
+
+.card-content{
+    position:absolute;
+    bottom:-40px;
+    left:50%;
+    transform:translateX(-50%);
+    background:white;
+    width:85%;
+    padding:40px 20px 25px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+
+.profile{
+    width:70px !important;
+    height:70px;
+    border-radius:50%;
+    position:absolute;
+    top:-35px;
+    left:50%;
+    transform:translateX(-50%);
+    border:4px solid white;
+}
+
+
+.card-content h3{
+    margin-top:40px;
+    margin-bottom:10px;
+}
+
+
+.card-content p{
+    font-size:14px;
+    color:#555;
+    margin-bottom:15px;
+}
+
+
+.stars{
+    color:gold;
+    font-size:18px;
+}
+.footer{
+    background:#08124d;
+    color:white;
+    padding:60px 80px;
+}
+
+.footer-container{
+    display:flex;
+    justify-content:space-between;
+    gap:50px;
+    flex-wrap:wrap;
+}
+
+.footer-col{
+    flex:1;
+    min-width:250px;
+}
+
+.footer-col h3{
+    color:gold;
+    margin-bottom:20px;
+    font-size:22px;
+}
+
+.footer-col p{
+    line-height:1.7;
+    margin-bottom:10px;
+}
+
+.footer-col ul{
+    list-style:none;
+}
+
+.footer-col ul li{
+    margin-bottom:12px;
+}
+
+.footer-col ul li a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+.footer-col ul li a:hover{
+    color:gold;
+}
+
+.logo{
+    color:gold;
+    margin-bottom:20px;
+}
+
+.social-icons{
+    margin-top:20px;
+}
+.social-icons img{
+    height: 30px;
+    width: 30px;
+}
+
+.social-icons a{
+    display:inline-block;
+    margin-right:15px;
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.social-icons a:hover{
+    color:gold;
+}
+/* ================= MOBILE RESPONSIVE ================= */
+
+@media (max-width: 768px){
+
+/* Navbar */
+.navbar{
+    flex-direction: column;
+    padding: 10px;
+}
+
+.navlinks{
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+}
+
+/* Banner */
+.bannercontent h1{
+    font-size: 22px;
+}
+
+.bannercontent p{
+    font-size: 14px;
+}
+
+/* Grid Section */
+.grid{
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Why Choose Section */
+.container{
+    flex-direction: column;
+}
+
+.features{
+    width: 100%;
+    grid-template-columns: 1fr;
+}
+
+.house-image{
+    width: 100%;
+}
+
+/* Services Images */
+.gal,
+.gall,
+.galle{
+    flex-direction: column;
+    display: flex;
+}
+
+.gal1 img,
+.gal2 img,
+.gall1 img,
+.gall2 img,
+.gall3 img,
+.gall4 img{
+    width: 100%;
+    height: auto;
+}
+
+/* Testimonials */
+.testimonial-section{
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Footer */
+.footer-container{
+    flex-direction: column;
+    text-align: center;
+}
+
+}
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+ 
+<div class="logo">
+    <img src="samples/nagarcoillogo.jpg">
+</div>
+ 
+<ul class="navlinks">
+ 
+ 
+    <li><a href="#">About</a></li>
+    <li><a href="#">Services</a></li>
+    <li><a href="#">Plan&Pricing</a></li>
+    <li><a href="#">Project</a></li>
+    <li><a href="#" class="contact">Enquiry</a></li>
+ 
+</ul>
+ 
+ 
+        </nav>
+ 
+        <section class="banner">
+            <div class="bannercontent">
+                <h1>Your <span>dream</span> space, built to <br><text align="center">perfection.</h1>
+                <p>Ready to bring your project to life? Let's create<br> something extraordinary together.</p>
+                <button>Book Now</button>
+            </div>
+        </section>
+        <section class="flex">
+             <div class="head">
+            <h1><span>NAGARCOIL</span> BUILDERS</h1></div>
+            <div class="grid">
+                <div class="grid1">
+                    <img src="samples/nagarcal.png">
+                    <p>Calender Date</p></div>
+                    <div class="grid2">
+                        <img src="samples/nagarcoil2.png">
+                        <p>Qualitity Granted</p>
+                    </div>
+                    <div class="grid3">
+                        <img src="samples/nagarcoil3.png">
+                        <p>Low Cost</p>
+                    </div>
+                    <div class="grid4">
+                        <img src="samples/nagarcoil4.png">
+                        <p>Top Rated</p>
+                    </div>
+                    <div class="grid5">
+                        <img src="samples/nagarcoil5.png">
+                        <p>Budget Friendly</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="para">
+            <h1>Why <span>Choose</span> Us</h1>
+            <p>At Nagercoil Builders, we deliver top-quality construction with precision, reliability, and excellence. Our expert team<br>
+            ensures on-time project completion, using premium materials and innovative techniques. With a commitment to safety and<br>
+        customer satisfaction, we bring your vision to life with professionalism and integrity. Choose us for a hassle-free building<br>
+    experience!</p>
+        </section>
+       <section class="why-choose">
+
+  <div class="container">
+
+    <!-- LEFT SIDE -->
+    <div class="features">
+
+      <div class="feature">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png">
+        <div>
+          <h3>Experienced Team</h3>
+          <p>Our experienced team combines expertise, innovation, and dedication to deliver exceptional construction results tailored to your vision.</p>
+        </div>
+      </div>
+
+      <div class="feature">
+        <img src="https://cdn-icons-png.flaticon.com/512/942/942751.png">
+        <div>
+          <h3>Quality Construction</h3>
+          <p>Delivering excellence through superior craftsmanship, durable materials, and meticulous attention to detail in every project.</p>
+        </div>
+      </div>
+
+      <div class="feature">
+        <img src="https://cdn-icons-png.flaticon.com/512/854/854894.png">
+        <div>
+          <h3>Customizable Designs</h3>
+          <p>Experience the freedom of customizable designs tailored to match your unique vision and lifestyle.</p>
+        </div>
+      </div>
+
+      <div class="feature">
+        <img src="https://cdn-icons-png.flaticon.com/512/747/747376.png">
+        <div>
+          <h3>Transparent Process</h3>
+          <p>Clear communication, no hidden costs, and full visibility at every stage.</p>
+        </div>
+      </div>
+
+      <div class="feature">
+        <img src="https://cdn-icons-png.flaticon.com/512/190/190411.png">
+        <div>
+          <h3>Timely Completion</h3>
+          <p>We ensure efficient execution without compromising on quality.</p>
+        </div>
+      </div>
+
+      <div class="feature">
+        <img src="https://cdn-icons-png.flaticon.com/512/921/921347.png">
+        <div>
+          <h3>In-house Team of Experts</h3>
+          <p>Every project is executed with precision, expertise, and dedication.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- RIGHT SIDE IMAGE -->
+    <div class="house-image">
+      <img src="samples/house.png">
+    </div>
+
+  </div>
+
+</section>
+        <section class="service">
+            <h2><span>Services</span> We Provide</h2>
+            <p>We offer a comprehensive range of construction services, including residential and commercial building, renovation, interior<br>
+            design, and project management. Our skilled team ensures high-quality craftsmanship, timely delivery, and cost-effective<br>
+        solutions. From concept to completion, we turn your ideas into reality with excellence and reliability.</p>
+        <div class="gal">
+            <div class="gal1">
+            <img src="samples/consulting.png"> <button>consulting</button>
+            </div>
+             <div class="gal2">
+            <img src="samples/estimate.png"> <button>Estimate</button>
+            </div>
+           </div>
+           <div class="gall">
+             <div class="gall1">
+                <img src="samples/figma.jpeg">
+                <button>Plan & Design</button>
+            </div>
+            <div class="gall2">
+                <img src="samples/construction.png">
+                <button>Construction</button>
+            </div>
+            
+            </div>
+            <div class="galle">
+            <div class="gall3">
+                <img src="samples/flooring.png">
+                <button>Flooring Work</button>
+            </div>
+            <div class="gall4">
+                <img src="samples/painting.png">
+                <button>Painting Work</button>
+            </div>
+           </div>
+           
+        </section>
+        <div class="view">
+            <button>View More</button>
+           </div>
+          <section class="testimonial-section">
+
+    <div class="testimonial-card">
+        <img src="samples/card1.png" alt="">
+        <div class="card-content">
+            <img class="profile" src="samples/card11.jpeg" alt="">
+            <h3>Aaron</h3>
+            <p>Lorem ipsum dolor sit amet consectetur. Netus aliquam aliquet urna eu quis vel non aenean urna.</p>
+            <div class="stars">★★★★★</div>
+        </div>
+    </div>
+
+    <div class="testimonial-card">
+        <img src="samples/card2.png" alt="">
+        <div class="card-content">
+            <img class="profile" src="samples/card21.jpeg" alt="">
+            <h3>Adelina</h3>
+            <p>Lorem ipsum dolor sit amet consectetur. Netus aliquam aliquet urna eu quis vel non aenean urna.</p>
+            <div class="stars">★★★★★</div>
+        </div>
+    </div>
+
+    <div class="testimonial-card">
+        <img src="samples/card3.png" alt="">
+        <div class="card-content">
+            <img class="profile" src="samples/card31.jpeg" alt="">
+            <h3>Client</h3>
+            <p>Lorem ipsum dolor sit amet consectetur. Netus aliquam aliquet urna eu quis vel non aenean urna.</p>
+            <div class="stars">★★★★★</div>
+        </div>
+    </div>
+
+</section>
+
+            </div>
+           </section>
+           <footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- Column 1 -->
+        <div class="footer-col">
+            <h2 class="logo">NAGERCOIL BUILDERS</h2>
+            <p>
+                Nagercoil Builders offering a range of services from
+                residential and commercial building to interior design
+                and renovation.
+            </p>
+
+            <div class="social-icons">
+                <a href="https://www.instagram.com/nagercoilbuilderss?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw%3D%3D"><img src="samples/instaicon.png"></a>
+                <a href="https://www.youtube.com/@Nagercoilbuilders"><img src="samples/youtube.png"></a>
+                <a href="https://www.facebook.com/people/Nagercoil-Builders/pfbid02aQLwZjHy7LWmHvUvLRqQcC6etsL93wQYdiZdawQLkKavgoznPWEqdQufheexBZDrl/"><img src="samples/facebook.png"></a>
+            </div>
+        </div>
+
+        <!-- Column 2 -->
+        <div class="footer-col">
+            <h3>Categories</h3>
+            <ul>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Plans and Pricing</a></li>
+                <li><a href="#">Projects</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 3 -->
+        <div class="footer-col">
+            <h3>Contact Us</h3>
+
+            <p>📞 +91 9597751076, 9443102048</p>
+            <p>✉ nagercoilbuilders2@gmail.com</p>
+            <p>🌐 www.nagercoilbuilders.com</p>
+            <p>📍 4/26A Adaikalapattinam, Pavoorchatram</p>
+        </div>
+
+    </div>
+
+</footer>
+</body>
+</html>

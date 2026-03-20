@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Form</title>
+
+<style>
+  /* body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:#f2f2f2;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    margin:0;
+  } */
+
+  .form-box{
+    background:white;
+    padding:20px;
+    border-radius:8px;
+    width:350px;
+    max-width:90%;  /* important for mobile */
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+  }
+
+  h2{
+    text-align:center;
+  }
+
+  input, textarea{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+    box-sizing:border-box;
+  }
+
+  button{
+    width:100%;
+    padding:12px;
+    border:none;
+    background:blue;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+  }
+
+  button:hover{
+    background:darkblue;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="form-box">
+  <h2>Contact Us</h2>
+
+  <form>
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Email">
+    <textarea rows="4" placeholder="Message"></textarea>
+    <button type="submit">Send</button>
+  </form>
+</div>
+
+</body>
+</html>

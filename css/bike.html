@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bike showroom</title>
+     <link rel="icon" type="image/svg" href="TVSLogo-hr.svg">
+     <style>
+        .nav {
+         display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #cfe0e0;
+    padding: 10px 40px;
+        }
+        .nav img{
+            width: 120px;
+        }
+      .nav  a{
+    margin-left: 30px;
+    text-decoration: none;
+    color: blue;
+    font-weight: bold;
+}
+.banner img{
+    height: auto;
+    width: 100%;
+    object-fit: cover;
+}
+.grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    /* background-color: azure; */
+    border: 1px solid salmon;
+    position: relative;
+    text-align: center;
+    padding: 30px;
+}
+.hh h1{
+    text-align: center;
+}
+.hh span{
+    color: brown;
+}
+.grid1 img h5 p{
+        position: absolute;
+ height: 400px;
+    width: 400px;
+    border: 2px solid brown;
+    border-radius: 50px;
+    gap: 20px;
+}
+
+.grid1:hover{
+ background-color: aqua;
+}
+.grid1:hover{
+    transform: scale(1.1);
+}
+.grid1 button{
+    background-color:#00ccff ;
+    border: 1px solid brown;
+    border-radius: 50px;
+    height: 30px;
+}
+.grid1 button:hover{
+    background-color:lightgreen;
+}
+/* /grid2/ */
+.grid2 img h5 p{
+        position: absolute;
+ height: 400px;
+    width: 400px;
+    border: 2px solid sandybrown;
+    border-radius: 40px;
+    gap: 30px;
+}
+
+.grid2:hover{
+ background-color: aqua;
+}
+.grid2:hover{
+    transform: scale(1.1);
+}
+.grid2 button{
+    background-color:#00ccff ;
+    border: 1px solid brown;
+    border-radius: 50px;
+    height: 30px;
+}
+.grid2 button:hover{
+    background-color:lightgreen;
+}
+/* grid3 */
+.grid3 img h5 p{
+        position: absolute;
+ height: 400px;
+    width: 400px;
+    border: 2px solid sandybrown;
+    border-radius: 40px;
+    gap: 20px;
+}
+
+.grid3:hover{
+ background-color: aqua;
+}
+.grid3:hover{
+    transform: scale(1.1);
+}.grid3 button{
+    background-color:#00ccff ;
+    border: 1px solid brown;
+    border-radius: 50px;
+    height: 30px;
+}
+.grid3 button:hover{
+    background-color:lightgreen;
+     transform: translateY(-20px);
+}
+
+.footer-bottom{
+    text-align: center;
+    color: white;
+    margin-top: 20px;
+    border-top: 1px solid white;
+    padding-top: 10px;
+    background-color:  #040837;
+
+}
+/* 📱 Mobile View */
+@media (max-width: 768px){
+
+/* Navbar */
+.nav{
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+}
+
+/* Banner */
+.banner img{
+    height: auto;
+}
+
+/* Grid becomes 1 column */
+.grid{
+    grid-template-columns: 1fr;
+    padding: 10px;
+}
+
+/* Grid items full width */
+.grid1, .grid2, .grid3{
+    width: 100%;
+}
+
+/* Image responsive */
+.grid1 img,
+.grid2 img,
+.grid3 img{
+    width: 100%;
+    height: auto;
+}
+
+/* Buttons stack */
+.grid1 button,
+.grid2 button,
+.grid3 button{
+    display: block;
+    margin: 10px auto;
+}
+
+/* Heading size reduce */
+.hh h1{
+    font-size: 22px;
+}
+
+}
+
+     </style>
+</head>
+<body>
+<nav class="nav">
+    <img src="samples/TVSLogo-hr.svg">
+    
+    <a href="#">BUY</a>
+    <a href="#">TEST RIDE</a>
+    <a href="#">DEALERS</a>
+
+</nav>
+<div class="banner">
+<img src="samples/tvsbanner.webp">
+</div>
+  <div class="hh">  <h1>Discover Your Ride
+<span>Vehicles</span></h1></div>
+<div class="grid">
+
+    <div class="grid1">
+        <img src="samples/tvsgrid1.webp">
+        <h5>APACHE RTX</h5>
+        <p>Starting Rate $199000</p>
+        <button>Know more</button>
+        <button>BUY</button>
+    </div>
+    <div class="grid2">
+        <img src="samples/tvsgrid2.webp">
+        <h5>APACHE RR 310</h5>
+        <p>Starting Rate $2 59 990</p>
+        <button>Know more</button>
+        <button>BUY</button>
+    </div>
+    <div class="grid3">
+        <img src="samples/tvsgrid4.webp">
+        <h5>APACHE RTX 310</h5>
+        <p>Starting Rate $ 2 24 990</p>
+        <button>Know more</button>
+        <button>BUY</button>
+    </div>
+</div>
+<div class="footer-bottom">
+    © 2026 TVS Motor Company
+</div>
+</div>
+</body>
+</html>

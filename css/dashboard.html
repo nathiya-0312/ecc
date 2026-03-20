@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+ <style>
+    body{
+  margin:0;
+  font-family: Arial, sans-serif;
+}
+
+/* Topbar */
+.topbar{
+  background:#2c3e50;
+  color:white;
+  padding:15px;
+}
+
+/* Sidebar + Main */
+.layout{
+  display:flex;
+}
+
+/* Sidebar */
+.sidebar{
+  width:200px;
+  background:#34495e;
+  height:100vh;
+  padding:20px;
+}
+
+.sidebar a{
+  display:block;
+  color:white;
+  margin:10px 0;
+  text-decoration:none;
+}
+
+
+.main{
+  flex:1;
+  padding:20px;
+  display:grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap:20px;
+}
+
+
+.card{
+  background:#ecf0f1;
+  padding:40px;
+  text-align:center;
+  border-radius:10px;
+  font-weight:bold;
+}
+
+ </style>
+</head>
+<body>
+
+  <div class="topbar">
+    <h2>My Dashboard</h2>
+  </div>
+
+  <div class="layout">
+
+    <div class="sidebar">
+      <a href="#">Home</a>
+      <a href="#">Users</a>
+      <a href="#">Reports</a>
+      <a href="#">Settings</a>
+    </div>
+
+
+    <div class="main">
+      <div class="card">Total Users</div>
+      <div class="card">Revenue</div>
+      <div class="card">Orders</div>
+      <div class="card">Growth</div>
+    </div>
+  </div>
+
+</body>
+</html>

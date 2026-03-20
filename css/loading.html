@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .btn{
+  position: relative;
+  padding: 20px;
+  border: none;
+  background: blue;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Spinner style */
+.spinner{
+  width:18px;
+  height:18px;
+  border:3px solid transparent;
+  border-top:3px solid white;
+  border-radius:50%;
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%, -50%);
+  animation: spin 0.8s linear infinite;
+  display:none;   /* hidden by default */
+}
+
+/* Show spinner on hover (demo purpose) */
+.btn:hover .spinner{
+  display:block;
+}
+
+.btn:hover .text{
+  visibility:hidden;
+}
+
+/* rotation */
+@keyframes spin{
+  from{ transform:translate(-50%, -50%) rotate(0); }
+  to{ transform:translate(-50%, -50%) rotate(360deg); }
+}
+
+    </style>
+</head>
+<body>
+    <button class="btn">
+  <span class="text">Submit</span>
+  <span class="spinner"></span>
+</button>
+
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: aquamarine;
+            margin: 0;
+            font-family: 'Times New Roman', Times, serif;
+        }
+.header{
+    font-size: larger;
+    color: purple;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.ul{
+background-color: antiquewhite;
+display: flex;
+/* align-items: flex-end; */
+justify-content: flex-end;
+cursor: pointer;
+gap: 20px;
+font-size: 20px;
+}
+.card{
+    height: 250px;
+    width: 250px;
+    background-color: brown;
+    border: 2px solid black;
+    font-size: 10px ;
+    text-align:center;
+   
+}
+.card img{
+    height: 50px;
+    width: 50px;
+    padding: 10px;
+       box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.3);
+
+}
+.card h1{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.card button{
+    color: blue;
+    border: 2px solid peru;
+}.card p,h1{
+    color: #34ebdb;
+}
+.from{
+    text-align: center;
+}
+
+    </style>
+</head>
+<body>
+    <h1 class="header">My Profile</h1>
+    <!-- <p >This page contain collected information</p> -->
+    <ul class="ul">
+        <li><a href="#">Home</a></li>
+         <li><a href="#">Profile</a></li>
+        <li><a href="#">Contact us</a></li>
+    </ul>
+<div class="card">
+    <img src="samples/icon1.jfif">
+    <h1>NATHIYA R</h1>
+    <p>Fullstack Developer</p>
+    <button>HTML</button>
+    <button>CSS</button>
+</div>
+    <section class="table">
+    <table border="">
+        <tr>
+            <td>Name</td>
+            <td>course</td>
+            <td>percentage</td>
+        </tr>
+        <tr>
+             <td>Nathiya</td>
+            <td>BE</td>
+            <td>86</td>
+        </tr>
+         <tr>
+             <td>Rathidevi</td>
+            <td>BE</td>
+            <td>90</td>
+        </tr>
+    </table></section><br>
+  <section class="from">
+ <h3>Login</h3> <br>
+    <from>
+        <td> User name<input type="text" placeholder=" Enter user name"></td><br>
+        <td>password<input type="number" placeholder="Enter your password" required></td><br>
+          <button>login</button>
+    </from>
+  </section>
+  <section class="contact">
+    <h4>Contact</h4>
+<from>
+    <td><input type="text" placeholder="name"></td><br>
+     <td><input type="text" placeholder="mail id"></td><br>
+    <button>Submit</button>
+</from>
+  </section>
+  <section class="footer">
+    <footer>
+       <p>contact us@nathiyaravi0312@gmail.com</p>
+    </footer>
+
+  </section>
+       
+   
+</body>
+</html>

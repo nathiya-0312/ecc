@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Navbar</title>
+
+<style>
+  body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+
+  .navbar{
+    background:#333;
+    color:white;
+    padding:10px 20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+  }
+
+  .logo{
+    font-size:20px;
+    font-weight:bold;
+  }
+
+  .nav-links{
+    list-style:none;
+    display:flex;
+    gap:15px;
+    margin:0;
+  }
+
+  .nav-links a{
+    color:white;
+    text-decoration:none;
+    padding:8px 10px;
+  }
+
+  .nav-links a:hover{
+    background:#555;
+    border-radius:4px;
+  }
+
+  /* ☑ Hide menu button on desktop */
+  .menu-btn{
+    display:none;
+    font-size:22px;
+    cursor:pointer;
+  }
+
+  /* 📱 Mobile */
+  @media (max-width: 600px){
+    .nav-links{
+      display:none;          /* hide links */
+      flex-direction:column;
+      background:#333;
+      position:absolute;
+      top:60px;
+      right:0;
+      width:150px;
+      padding:10px;
+    }
+
+    .navbar.active .nav-links{
+      display:flex;          /* show when active */
+    }
+
+    .menu-btn{
+      display:block;         /* show hamburger */
+    }
+  }
+</style>
+</head>
+
+<body>
+
+<nav class="navbar" id="nav">
+  <div class="logo">MyLogo</div>
+
+  <ul class="nav-links">
+    <li><a href="#">Home</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Services</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+
+  <!-- <div class="menu-btn" onclick="toggleMenu()">☰</div> -->
+</nav>
+
+<!-- <script>
+function toggleMenu(){
+  document.getElementById("nav").classList.toggle("active");
+}
+</script> -->
+
+</body>
+</html>

@@ -1,0 +1,42 @@
+h2{
+    font-size: 18px;
+}
+.product-card1{
+    /* box-sizing: content-box; */
+   background-color: lightgreen;
+   border: 2px solid brown;
+   width: 100px;
+   height: 100px;
+   margin: 20px;
+   padding: 10px;
+}
+.product-card2{
+    /* box-sizing: content-box; */
+    background-color: lightgreen;
+   border: 2px solid brown;
+   width: 100px;
+   height: 100px;
+   margin: 20px;
+   padding: 10px;
+}
+.product-card3{
+    /* box-sizing: content-box; */
+    background-color: lightgreen;
+   border: 2px solid brown;
+   width: 100px;
+   height: 100px;
+   margin: 20px;
+   padding: 10px;
+}
+.product-card1 p{
+    font-weight: bold;
+}
+.product-card2 p{
+    font-weight: bold;
+}
+.product-card3 p{
+    font-weight: bold;
+}
+#promotext{
+    color: red;
+}

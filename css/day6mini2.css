@@ -1,0 +1,12 @@
+/* style for input using class selector */
+.styled-input{
+    width: 300px;
+    padding: 8px 12px;
+  border: 1px solid #ccc;
+    margin: 5px;
+}
+
+/* space below the whole group */
+div{
+    margin-bottom: 15px;
+}

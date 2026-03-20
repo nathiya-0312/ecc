@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>reg</title>
+   <style>
+    h1{
+        color: palevioletred;
+        text-align: center;
+    }
+    body{
+        background-color: aqua;
+    height: 100vh;              /* full screen height */
+    display: flex;
+    justify-content: center;    /* center horizontally */
+    align-items: center;        /* center vertically */
+}
+
+.form{
+    display: flex;
+    /* flex-direction: column;     items in column */
+    row-gap: 50px;              /* gap between rows */
+    width: 250px;
+}
+   </style>
+</head>
+<body>
+    <h1> Registration from</h1>
+    <from class="from">
+        <tr>
+            <td>User name<input type="text"placeholder="enter user name"></td><br>
+              <td>Father name<input type="text"placeholder="enter father name"></td><br>
+                <td>Email id<input type="text"placeholder="enter Email id"></td><br>
+                <tr>Gender
+                    <td><input type="radio">male</td>
+                     <td><input type="radio">Female</td>
+                </tr><br>
+                <tr>Educational Qualification
+<td><select>
+    <option>Select the group</option>
+    <option>BE</option>
+    <option>DECE</option>
+    <option>BSC</option></select>
+</td></tr><br>
+<tr>
+    <td>Lanuage known</td>
+    <td>
+        <select>
+            <option>language</option>
+            <option>Tamil</option>
+            <option>English</option>
+        </select>
+    </td><br>
+    <tr>
+        <td>Skill Known</td>
+        <td> <input type="radio">HTML</td>
+        <td><input type="radio">CSS</td>
+    </tr>
+</tr><br>
+<button>SUBMIT</button>
+                  
+        </tr>
+    </from>
+</body>
+</html>

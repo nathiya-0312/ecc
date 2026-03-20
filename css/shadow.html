@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .shadow{
+             width: 120px;
+  height: 120px;
+  background-color: #ffd700;   /* yellow */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  border-radius: 6px;
+   
+        }
+        .sh1{
+             box-shadow: 0px 0px 0px ;
+        }
+        .sh2{
+              box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.3);
+        }
+        .sh3{
+            box-shadow: 0px 20px 50px rgba(0, 0, 0, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <div class="shadow">
+    <div class="sh1">
+        <p>0px</p>
+    </div>
+    <div class="sh2">20px</div>
+    <div class="sh3">50px</div></div>
+</body>
+</html>

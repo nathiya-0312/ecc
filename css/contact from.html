@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Form</title>
+    <style>
+        body{
+            background-color: whitesmoke;
+            display: grid;
+            grid-template-columns: repeat(2,1fr);
+        }
+        h2{
+
+text-align: center;
+padding: 0;
+margin: 10px;
+}
+img{
+    padding-right: 2400px;
+}
+.from{
+    padding: 0 40px 40px 40px;
+}
+
+            
+    </style>
+</head>
+<body>
+
+<h2>Contact Us</h2>
+<!-- <img src="samples/icon1.jfif"> -->
+<form class="from">
+    <label>Full Name:</label><br>
+    <input type="text" name="fullname" required><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" name="email" required><br><br>
+
+    <label>Phone:</label><br>
+    <input type="tel" name="phone"><br><br>
+
+    <label>Message:</label><br>
+    <textarea name="message" rows="4" cols="30"></textarea><br><br>
+
+    <button type="submit">Send</button>
+    <button type="reset">Clear</button>
+</form>
+
+</body>
+</html>

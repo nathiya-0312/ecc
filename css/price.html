@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display: flex;
+            background-color: azure;
+            height: 300px;
+          gap: 10px;
+
+        }
+        .card{
+            flex: 1;
+            display: grid;
+            grid-template-columns: repeat(2,1fr);
+            border: 3px solid brown;
+            padding: 50px;
+            height: 100px;
+            width: 100px;
+            font-size: 20px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        button{
+            background-color: blanchedalmond;
+            border: 2px solid slategrey;
+        }
+ 
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1>$39</h1>
+           <p> data   3GB/day<br>
+            validity 33days<br>
+            calls NA</p>
+            <button>choose plan</button>
+        </div>
+          <div class="card">
+   <h1>$349</h1>
+           <p> data  5+ 3GB/day<br>
+            validity 28days<br>
+            calls UL</p>
+             <button>choose plan</button>
+          </div>
+            <div class="card">   <h1>$899</h1>
+           <p> data   5GB+2GB/day<br>
+            validity 90days<br>
+            calls UL</p>
+             <button>choose plan</button>
+
+            </div>
+    </div>
+</body>
+</html>

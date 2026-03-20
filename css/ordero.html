@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+          body{
+            font-family: Arial, sans-serif;
+            background-color: lavender;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .tracker-container{
+            width: 300%;
+            max-width: 700px;
+        }
+        .tracker{
+display: flex;
+justify-content: space-between;
+color: brown;
+position: relative;
+        }
+           .tracker::before{
+            content: "";
+            position: absolute;
+            top: 20px;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background-color: #ccc;
+            /* z-index: 0; */
+        }
+        .progress{
+            position: absolute;
+            top: 20px;
+            left: 0;
+            width: 75%; /* Change width based on progress */
+            height: 4px;
+            background-color: brown;
+            /* z-index: 2; */
+        }
+        .step{
+            position: relative;
+            text-align: center;
+            /* z-index: 2; */
+        }
+
+        .circle{
+            width: 40px;
+            height: 40px;
+            background-color: #ccc;
+            border-radius: 50%;
+            line-height: 40px;
+            color: white;
+            margin: auto;
+        }
+
+        .active .circle{
+            background-color: #4CAF50;
+        }
+
+        .label{
+            margin-top: 10px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="tracker-container">
+    <div class="tracker">
+           <div class="progress"></div>
+        <div class="step active">
+            <div class="circle">1</div>
+            <div class="label">Ordered</div>
+        </div>
+        <div class="step active">
+            <div class="circle">2</div>
+            <div class="label">Shipped</div>
+        </div>
+                <div class="step active">
+            <div class="circle">3</div>
+            <div class="label">Out of delivery</div>
+        </div>
+                     <div class="step active">
+            <div class="circle">4</div>
+            <div class="label">Delivery</div>
+                     </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>product card</title>
+    <style>
+        .productcard{
+            width: 300px;
+            position: relative;
+            background-color: azure;
+            /* border: 2px solid blue; */
+            border-radius: 10px;
+            text-align: center;
+        }
+        .sale_badge{
+            position: absolute;
+            top: -1px;
+            right: 15px;
+            z-index: 5;
+            background-color:green;
+            font-size: 20px;
+            border-radius: 50px;
+           border: 1px solid black;
+        }
+        h2 p{
+            color: black;
+        }
+        .productcard p{
+            font-size: 20px;
+            font-family: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            
+        }
+        .sale_badge:hover{
+            color: lightgreen;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="productcard">
+         <div class="sale_badge">
+        <span>sale</span>
+    </div>
+        <img src="samples/headphone.webp">
+        <h2>superpods immersion-Dolby Eardods</h2>
+        <p>$1999</p>
+    </div>
+   
+</body>
+</html>
